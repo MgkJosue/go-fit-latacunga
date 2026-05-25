@@ -125,7 +125,7 @@ export default function Hero() {
       <div className="absolute top-0 left-0 right-0 h-1 bg-[#F5C800]" aria-hidden="true" />
 
       {/* Content */}
-      <div className="relative z-10 text-center px-4 sm:px-6 max-w-5xl mx-auto pt-20">
+      <div className="relative z-10 text-center px-4 sm:px-6 max-w-5xl mx-auto pt-20 pb-24">
 
         {/* Badge */}
         <motion.div
@@ -207,7 +207,7 @@ export default function Hero() {
         >
           {[
             { num: "3,387+", label: "Seguidores" },
-            { num: "+5", label: "Años de experiencia" },
+            { num: "5+", label: "Años de experiencia" },
             { num: "2", label: "Sedes en Ecuador" },
           ].map((s) => (
             <div key={s.label} className="text-center">
